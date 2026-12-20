@@ -1,4 +1,4 @@
-## Что делает операция sema_v() в Counting Semaphore Дейкстры?
+![Таска](./task.jpg)
 
 sema_v - V
 
